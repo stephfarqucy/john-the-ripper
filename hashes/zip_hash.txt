@@ -1,0 +1,1 @@
+protected.zip/secret.txt:$pkzip2$1*1*2*0*26*1a*f5ab09dd*0*28*0*26*f5ab*15c3*f769001791084e9dc7ff9dab315303b6c220c3c7d1b85dcfc1ca75866d440a2de96d3d726e2c*$/pkzip2$:secret.txt:protected.zip::protected.zip
